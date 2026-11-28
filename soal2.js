@@ -37,7 +37,7 @@ const tBudi = pubsub.subscribe("olahraga", (t, d) => console.log(`Budi menerima 
 const tCitra = pubsub.subscribe("teknologi", (t, d) => console.log(`Citra menerima [${t}]: ${d}`));
 
 console.log("Terkirim ke:", pubsub.publish("olahraga", "Indonesia menang 2-0"));
-console.log("Terkirim ke:", pubsub.publish("teknologi", "Rilis Node.js terbaru"));
+console.log("Terkirim ke:", pubsub.publish("teknologi", "rilis Node.js terbaru"));
 console.log("Unsubscribe Budi:", pubsub.unsubscribe(tBudi));
 console.log("Terkirim ke:", pubsub.publish("olahraga", "Final digelar besok"));
 console.log("Terkirim ke:", pubsub.publish("kuliner", "Resep baru"));
